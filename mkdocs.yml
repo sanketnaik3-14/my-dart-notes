@@ -1,0 +1,38 @@
+# Project information
+site_name: My Digital Garden
+site_author: Your Name
+
+# Theme Configuration
+theme:
+  name: material
+  
+  # Add a logo or icon
+  # logo: assets/logo.svg
+  
+  # Features for better navigation and user experience
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+  # Color palette (you can switch between light and dark mode)
+  palette: 
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+# Extensions for enhancing Markdown
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
